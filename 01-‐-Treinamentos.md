@@ -5,8 +5,8 @@ Associado a [GSTI-Governaca-de-TI](https://github.com/Wanderson304/GSTI-Governac
 Associado a [Gest-o-Financeira](https://github.com/Wanderson304/Gest-o-Financeira) <br>
 
 [Webinar | Gestão financeira para TI](https://www.youtube.com/watch?v=SKpNyP3_zRE) <br>
-[]() <br>
-[]() <br>
+[GESTÃO FINANCEIRA NA ÁREA DE TI (com Grazielle Viana) | CAFÉ COM BPO](https://www.youtube.com/watch?v=6uikt3aP6lE) <br>
+
 
 
 
